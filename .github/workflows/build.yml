@@ -100,7 +100,7 @@ jobs:
     # of coverage without inbox noise.
     - name: Post coverage summary as PR comment
       if: ${{ !cancelled() && github.event_name == 'pull_request' && hashFiles('coverage-report/FileSummary.md') != '' }}
-      uses: marocchino/sticky-pull-request-comment@v3
+      uses: marocchino/sticky-pull-request-comment@v4
       with:
         header: coverage
         path: coverage-report/FileSummary.md
